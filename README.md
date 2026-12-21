@@ -1,5 +1,7 @@
 # Pokémon Añil in italiano
 
+[![Pokémon Añil in italiano per Windows](assets/anteprima.jpg)](https://fari-vii.github.io/pokemon-anil-ita/)
+
 **[Scarica il gioco per Windows · ZIP da 604 MB](https://github.com/Fari-VII/pokemon-anil-ita/releases/latest/download/Pokemon-Anil-ITA.zip)** · [Pagina e guida](https://fari-vii.github.io/pokemon-anil-ita/) · [Note della versione](https://github.com/Fari-VII/pokemon-anil-ita/releases/latest)
 
 La traduzione italiana è già inclusa nel gioco.
