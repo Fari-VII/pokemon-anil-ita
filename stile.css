@@ -87,6 +87,11 @@ h1 span{color:white}
 .file a{border-left:2px solid #18337060;padding-left:14px}
 .file a:hover{color:#052890}
 .steps{padding-block:46px 68px}
+.fix{margin-top:32px;border-top:2px solid #14275629;padding-top:20px;overflow-wrap:anywhere}
+.fix summary{cursor:pointer;font-size:18px;font-weight:900}
+.fix summary:hover,.fix a{color:var(--blue)}
+.fix p{max-width:76ch;margin-top:12px}
+.fix a{font-weight:900}
 h2{font:400 49px/1 Jersey,monospace}
 .steps h2{display:flex;align-items:center;gap:15px}
 .steps h2:before{

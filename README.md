@@ -12,6 +12,10 @@ La traduzione italiana è già inclusa nel gioco.
 
 Per mantenere la traduzione, cerca gli aggiornamenti su [GitHub Releases](https://github.com/Fari-VII/pokemon-anil-ita/releases). L'aggiornatore della versione spagnola è escluso da questo pacchetto.
 
+## Errore di avvio con i vecchi salvataggi
+
+Il download completo include la correzione per `Multi Save.rb:783`. Se hai già installato la versione italiana ita-1, puoi [scaricare solo la patch da 1,3 MB](https://github.com/Fari-VII/pokemon-anil-ita/releases/download/ita-2/Fix-Avvio-Anil-ITA.zip). Chiudi il gioco e segui le [istruzioni di aggiornamento](https://github.com/Fari-VII/pokemon-anil-ita/releases/tag/ita-2). Conserva i tuoi salvataggi.
+
 ## Crediti
 
 [Pokémon Añil](https://lostiefangames.com/juegos/pokemon-anil/) è un fangame di EricLostie. Skyflyer e DPertierra hanno realizzato la Definitive Edition. Questa distribuzione in italiano è un progetto amatoriale indipendente.
