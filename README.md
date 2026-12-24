@@ -1,10 +1,20 @@
 # Pokémon Añil in italiano
 
-[![Pokémon Añil in italiano per Windows](assets/anteprima.jpg)](https://fari-vii.github.io/pokemon-anil-ita/)
+[![Pokémon Añil in italiano per Windows e Android](assets/anteprima-android.jpg)](https://fari-vii.github.io/pokemon-anil-ita/)
 
-**[Scarica il gioco per Windows · ZIP da 604 MB](https://github.com/Fari-VII/pokemon-anil-ita/releases/latest/download/Pokemon-Anil-ITA.zip)** · [Pagina e guida](https://fari-vii.github.io/pokemon-anil-ita/) · [Note della versione](https://github.com/Fari-VII/pokemon-anil-ita/releases/latest)
+**[Scarica per Windows · ZIP da 604 MB](https://github.com/Fari-VII/pokemon-anil-ita/releases/latest/download/Pokemon-Anil-ITA.zip)** · **[Scarica per Android · APK da 586 MB](https://github.com/Fari-VII/pokemon-anil-ita/releases/download/ita-2/Pokemon-Anil-ITA.apk)**
 
-La traduzione italiana è già inclusa nel gioco.
+La traduzione italiana è inclusa in entrambi i download. [Guida illustrata](https://fari-vii.github.io/pokemon-anil-ita/) · [Note della versione e impronte SHA-256](https://github.com/Fari-VII/pokemon-anil-ita/releases/tag/ita-2)
+
+## Android
+
+L’APK 3.4 richiede Android 5.0 o successivo e un sistema ARM a 64 bit (`arm64-v8a`). Il file è firmato con un certificato di debug.
+
+1. Scarica **Pokemon-Anil-ITA.apk** sul dispositivo.
+2. Apri il file dalla cartella **Download** e segui le istruzioni di Android.
+3. Avvia **Pokémon Añil** e attendi che l’app estragga i dati del gioco.
+
+## Windows
 
 1. Scarica **Pokemon-Anil-ITA.zip** dal link qui sopra. Il menu verde **Code** contiene solo i file del sito.
 2. Fai clic destro sullo ZIP e scegli **Estrai tutto**. Lascia insieme i file e le cartelle.
@@ -12,7 +22,7 @@ La traduzione italiana è già inclusa nel gioco.
 
 Per mantenere la traduzione, cerca gli aggiornamenti su [GitHub Releases](https://github.com/Fari-VII/pokemon-anil-ita/releases). L'aggiornatore della versione spagnola è escluso da questo pacchetto.
 
-## Errore di avvio con i vecchi salvataggi
+### Errore di avvio con i vecchi salvataggi su Windows
 
 Il download completo include la correzione per `Multi Save.rb:783`. Se hai già installato la versione italiana ita-1, puoi [scaricare solo la patch da 1,3 MB](https://github.com/Fari-VII/pokemon-anil-ita/releases/download/ita-2/Fix-Avvio-Anil-ITA.zip). Chiudi il gioco e segui le [istruzioni di aggiornamento](https://github.com/Fari-VII/pokemon-anil-ita/releases/tag/ita-2). Conserva i tuoi salvataggi.
 

@@ -16,7 +16,7 @@ a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1.5px}
 a:focus-visible{outline:4px solid #ee6f2d;outline-offset:5px}
 .wrap{width:min(1160px,86%);margin:auto}
 header{background:#fffef9;border-bottom:3px solid var(--ink)}
-.bar,nav,.brand,.github,.edition,.cta,.file,.step,.about,.up{display:flex;align-items:center}
+.bar,nav,.brand,.github,.edition,.cta,.step,.about,.up{display:flex;align-items:center}
 .bar{height:76px;justify-content:space-between}
 .bar a,.cta,.up{text-decoration:none}
 .brand{font:400 36px/.95 Jersey,monospace;gap:12px;white-space:nowrap}
@@ -74,19 +74,36 @@ h1{
 }
 h1 span{color:white}
 .lede{max-width:23em;font-size:clamp(18px,1.52vw,22px);font-weight:750;line-height:1.45;text-wrap:pretty}
+.downloads{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;
+  width:min(100%,450px);margin-top:30px;
+}
 .cta{
-  margin-top:32px;gap:13px;
-  font-size:21px;font-weight:950;
+  justify-content:space-between;gap:10px;
+  font-size:21px;font-weight:950;line-height:1.15;text-align:left;
   background:#204ed1;color:white;
   border:3px solid var(--ink);border-radius:13px;
-  padding:15px 28px;box-shadow:0 5px var(--ink),inset 0 3px #ffffff38;
+  padding:13px 18px;box-shadow:0 5px var(--ink),inset 0 3px #ffffff38;
 }
+.cta small{display:block;margin-top:3px;font-size:14px;font-weight:750}
 .cta:hover{background:#123bb6}
+.android{background:#52e79e;color:#092e3d}
+.android:hover{background:#38d98b}
 .cta:active,.github:active{transform:translateY(3px);box-shadow:0 1px var(--ink)}
-.file{margin-top:22px;gap:14px;font-size:15px;line-height:1.25;font-weight:800}
-.file a{border-left:2px solid #18337060;padding-left:14px}
-.file a:hover{color:#052890}
-.steps{padding-block:46px 68px}
+.notes{margin-top:22px;font-size:15px;line-height:1.25;font-weight:800}
+.notes:hover{color:#052890}
+.steps{padding-block:46px 68px;display:grid;grid-template-columns:1fr auto;align-items:center}
+.steps input{position:absolute;width:1px;height:1px;opacity:0}
+.switch{display:flex;align-items:center;border:2px solid var(--ink);background:white;border-radius:11px;padding:4px;box-shadow:0 2px var(--ink)}
+.switch label{cursor:pointer;padding:7px 19px;font-weight:900;border-radius:6px;line-height:1.4}
+.switch label:hover{background:#edf5ff}
+#win:checked ~ .switch label[for=win]{background:#204ed1;color:white}
+#android:checked ~ .switch label[for=android]{background:#52e79e;color:#092e3d}
+#win:focus-visible ~ .switch label[for=win],#android:focus-visible ~ .switch label[for=android]{outline:3px solid #ee6f2d;outline-offset:2px}
+#guida-win,#guida-android{grid-column:1/-1;min-width:0}
+#win:checked ~ #guida-android,#android:checked ~ #guida-win{display:none}
+.apk-info{margin-top:30px;font-size:15px}
+.apk-info a{font-weight:850}
 .fix{margin-top:32px;border-top:2px solid #14275629;padding-top:20px;overflow-wrap:anywhere}
 .fix summary{cursor:pointer;font-size:18px;font-weight:900}
 .fix summary:hover,.fix a{color:var(--blue)}
@@ -144,6 +161,9 @@ footer{background:var(--ink);color:#e8f1ff}
   .land:after{background:linear-gradient(90deg,#ccf3fffa,#ccf3ffe6 35%,#ccf3ff00 68%)}
   h1{font-size:64px}
   .lede{max-width:20em}
+  .downloads{width:min(100%,390px);gap:12px}
+  .cta{font-size:19px;padding:12px 14px;gap:7px}
+  .cta small{font-size:13px}
   li p{max-width:none;font-size:15px}
   li{padding-bottom:71px}
   .sprite{width:58px;right:16px;bottom:10px}
@@ -163,9 +183,10 @@ footer{background:var(--ink);color:#e8f1ff}
   .flag{width:25px;height:18px}
   h1{font-size:clamp(44px,12.2vw,75px);margin:14px 0 17px}
   .lede{font-size:17px;max-width:24em;text-wrap:balance;padding-inline:12px}
-  .cta{font-size:18px;margin-top:22px;padding:13px 22px}
-  .file{font-size:14px;gap:10px;margin-top:20px}
-  .file a{padding-left:10px}
+  .downloads{margin-top:22px;width:min(94%,402px)}
+  .cta{font-size:18px;padding:12px;gap:6px}
+  .cta small{font-size:12px}
+  .notes{font-size:14px;margin-top:20px}
   .scene{
     inset:auto 0 0 auto;transform:none;width:max(100%,735px);height:auto;aspect-ratio:2.5;
     background-size:100% 100%;
@@ -173,7 +194,9 @@ footer{background:var(--ink);color:#e8f1ff}
   .land:after{background:linear-gradient(#b4e9ff 0%,#b4e9ff00 42%);height:max(40vw,294px);inset:auto 0 0}
   .trainer{width:15%;left:68%;bottom:1%}
   .pika{width:7.2%;left:78%;bottom:5%}
-  .steps{padding-block:32px 48px;max-width:540px}
+  .steps{padding-block:32px 48px;max-width:540px;grid-template-columns:1fr}
+  .switch{margin-top:18px;text-align:center}
+  .switch label{flex:1}
   h2{font-size:40px}
   ol{grid-template-columns:1fr;margin-top:20px;gap:19px}
   li{padding:17px 95px 17px 18px;min-height:0}
@@ -187,11 +210,20 @@ footer{background:var(--ink);color:#e8f1ff}
   .scene{right:-5%}
   .land:after{background:linear-gradient(#b4e9ff 0%,#b4e9ffed 9%,#b4e9ff00 42%)}
 }
+@media(max-width:410px){
+  .downloads{gap:10px;width:96%}
+  .cta{padding:11px 9px;gap:5px}
+  .cta svg:last-child{width:17px}
+  .os-icon{width:22px;height:22px}
+}
 @media(max-width:370px){
   nav{gap:9px;font-size:13px}
   .brand{font-size:25px}
   .edition{font-size:18px}
-  .file{font-size:13px}
+  .cta{font-size:16px;justify-content:center;gap:9px}
+  .cta .os-icon{display:none}
+  .cta svg:last-child{width:19px}
+  .notes{font-size:13px}
   .lede{font-size:16px}
   li{padding-right:70px}
   .sprite{width:52px;right:9px;bottom:calc(50% - 26px)}
