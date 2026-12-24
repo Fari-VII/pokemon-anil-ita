@@ -16,14 +16,12 @@ a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1.5px}
 a:focus-visible{outline:4px solid #ee6f2d;outline-offset:5px}
 .wrap{width:min(1160px,86%);margin:auto}
 header{background:#fffef9;border-bottom:3px solid var(--ink)}
-.bar,nav,.brand,.github,.edition,.cta,.step,.about,.up{display:flex;align-items:center}
+.bar,nav,.brand,.edition,.cta,.step,.about,.up{display:flex;align-items:center}
 .bar{height:76px;justify-content:space-between}
 .bar a,.cta,.up{text-decoration:none}
 .brand{font:400 36px/.95 Jersey,monospace;gap:12px;white-space:nowrap}
 nav{gap:36px;font-weight:850}
-.github{gap:9px;padding:8px 17px;border-radius:9px;border:2px solid;box-shadow:0 2px var(--ink);background:white}
 nav a:hover,.step a:hover,.steps p a:hover{color:var(--blue)}
-.github:hover{background:#edf5ff}
 .hero{
   position:relative;isolation:isolate;overflow:hidden;
   border-bottom:4px solid var(--ink);
@@ -89,7 +87,7 @@ h1 span{color:white}
 .cta:hover{background:#123bb6}
 .android{background:#52e79e;color:#092e3d}
 .android:hover{background:#38d98b}
-.cta:active,.github:active{transform:translateY(3px);box-shadow:0 1px var(--ink)}
+.cta:active{transform:translateY(3px);box-shadow:0 1px var(--ink)}
 .notes{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:22px;font-size:15px;line-height:1.35;font-weight:800}
 .notes a:hover{color:#052890}
 .steps{padding-block:46px 68px;display:grid;grid-template-columns:1fr auto;align-items:center}
@@ -100,7 +98,10 @@ h1 span{color:white}
 #win:checked ~ .switch label[for=win]{background:#204ed1;color:white}
 #android:checked ~ .switch label[for=android]{background:#52e79e;color:#092e3d}
 #win:focus-visible ~ .switch label[for=win],#android:focus-visible ~ .switch label[for=android]{outline:3px solid #ee6f2d;outline-offset:2px}
-#guida-win,#guida-android{grid-column:1/-1;min-width:0}
+#guida-win,#guida-android,#versione{grid-column:1/-1;min-width:0}
+#versione{scroll-margin-top:24px}
+#versione dt{margin-top:14px;font-weight:900}
+#versione dd{margin:4px 0 0;font-size:14px;user-select:all}
 #win:checked ~ #guida-android,#android:checked ~ #guida-win{display:none}
 .apk-info{margin-top:30px;font-size:15px}
 .apk-info a{font-weight:850}
@@ -170,12 +171,11 @@ footer{background:var(--ink);color:#e8f1ff}
   .step{gap:8px}
 }
 @media(max-width:760px){
-  .home,.credits,.github span{display:none}
+  .home,.credits{display:none}
   .bar{height:62px}
   .brand{gap:8px;font-size:29px}
   .brand img{width:29px;height:29px}
   nav{gap:14px;font-size:14px}
-  .github{padding:6px;border-radius:7px}
   .hero{background:#b4e9ff}
   .intro{min-height:0;padding:40px 0 0;align-items:center;text-align:center}
   .hero .wrap{padding-bottom:clamp(270px,49vw,302px);width:95%}
