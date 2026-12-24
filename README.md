@@ -2,7 +2,7 @@
 
 [![Pokémon Añil in italiano per Windows e Android](assets/anteprima-android.jpg)](https://fari-vii.github.io/pokemon-anil-ita/)
 
-**[Scarica per Windows · ZIP da 604 MB](https://github.com/Fari-VII/pokemon-anil-ita/releases/latest/download/Pokemon-Anil-ITA.zip)** · **[Scarica per Android · APK da 586 MB](https://github.com/Fari-VII/pokemon-anil-ita/releases/download/ita-2/Pokemon-Anil-ITA.apk)**
+**[Scarica per Windows · ZIP da 604 MB](https://github.com/Fari-VII/pokemon-anil-ita/releases/latest/download/Pokemon-Anil-ITA.zip)** · **[Scarica per Android · APK 3.6 da 586 MB](https://github.com/Fari-VII/pokemon-anil-ita/releases/download/ita-2/Pokemon-Anil-ITA.apk)**
 
 La traduzione italiana è inclusa in entrambi i download. [Guida illustrata](https://fari-vii.github.io/pokemon-anil-ita/) · [Note della versione e impronte SHA-256](https://github.com/Fari-VII/pokemon-anil-ita/releases/tag/ita-2)
 
@@ -10,7 +10,9 @@ La traduzione italiana è inclusa in entrambi i download. [Guida illustrata](htt
 
 ## Android
 
-L’APK 3.4 richiede Android 5.0 o successivo e un sistema ARM a 64 bit (`arm64-v8a`). Il file è firmato con un certificato di debug.
+**Hai già la 3.4?** La 3.6 ha una firma diversa e Android non consente l’aggiornamento diretto. Disinstallando l’app rischi di perdere i salvataggi. Conserva l’app installata finché non hai verificato di poterli ripristinare. [APK precedente (3.4)](https://github.com/Fari-VII/pokemon-anil-ita/releases/download/ita-2/Pokemon-Anil-ITA-3.4.apk)
+
+L’APK 3.6 richiede Android 5.0 o successivo e un sistema ARM a 64 bit (`arm64-v8a`). Il file è firmato con un certificato di debug.
 
 1. Scarica **Pokemon-Anil-ITA.apk** sul dispositivo.
 2. Apri il file dalla cartella **Download** e segui le istruzioni di Android.

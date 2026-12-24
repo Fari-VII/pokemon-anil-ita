@@ -19,7 +19,7 @@
   <meta property="og:url" content="https://fari-vii.github.io/pokemon-anil-ita/">
   <link rel="icon" href="assets/ball.svg" type="image/svg+xml">
   <link rel="preload" href="assets/costa.png" as="image">
-  <link rel="stylesheet" href="stile.css?v=download">
+  <link rel="stylesheet" href="stile.css?v=apk36">
 </head>
 <body id="inizio">
   <header>
@@ -54,15 +54,16 @@
               <span>Windows<small>ZIP · 604 MB</small></span>
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></svg>
             </a>
-            <a class="cta android" data-os="android" aria-label="Scarica per Android, APK da 586 MB" href="https://github.com/Fari-VII/pokemon-anil-ita/releases/download/ita-2/Pokemon-Anil-ITA.apk">
+            <a class="cta android" data-os="android" aria-label="Scarica per Android, APK 3.6 da 586 MB" aria-describedby="avviso-apk" href="https://github.com/Fari-VII/pokemon-anil-ita/releases/download/ita-2/Pokemon-Anil-ITA.apk">
               <svg class="os-icon" width="30" height="30" viewBox="0 0 30 30" fill="currentColor" aria-hidden="true">
                 <path d="m6 5 4 7m14-7-4 7" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
                 <path fill-rule="evenodd" d="M1 22a14 14 0 0 1 28 0zM8 16a1.6 1.6 0 1 0 3.2 0 1.6 1.6 0 1 0-3.2 0m10.8 0a1.6 1.6 0 1 0 3.2 0 1.6 1.6 0 1 0-3.2 0"/>
               </svg>
-              <span>Android<small>APK · 586 MB</small></span>
+              <span>Android<small>APK 3.6 · 586 MB</small></span>
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></svg>
             </a>
           </div>
+          <p id="avviso-apk"><strong>Hai già l’APK 3.4?</strong> La firma diversa impedisce l’aggiornamento diretto alla 3.6. Disinstallando l’app rischi di perdere i salvataggi.</p>
           <div class="notes">
             <span>Il gioco non è open source.</span>
             <a href="#versione">Note della versione</a>
@@ -107,7 +108,7 @@
         <ol aria-label="Installazione su Android">
           <li class="leaf">
             <div class="step"><span>01</span><h3>Scarica l’APK</h3></div>
-            <p><a href="https://github.com/Fari-VII/pokemon-anil-ita/releases/download/ita-2/Pokemon-Anil-ITA.apk">Scarica l’APK</a> su un dispositivo con Android 5.0 o successivo e sistema ARM a 64 bit.</p>
+            <p><a href="https://github.com/Fari-VII/pokemon-anil-ita/releases/download/ita-2/Pokemon-Anil-ITA.apk" aria-describedby="avviso-apk">Scarica l’APK 3.6</a> su un dispositivo con Android 5.0 o successivo e sistema ARM a 64 bit.</p>
             <span class="sprite" aria-hidden="true"></span>
           </li>
           <li class="flame">
@@ -121,16 +122,19 @@
             <span class="sprite" aria-hidden="true"></span>
           </li>
         </ol>
-        <p class="apk-info">APK 3.4 · ARM64 · Firma con certificato di debug. <a href="#versione">Dettagli e impronta SHA-256</a></p>
+        <p class="apk-info">APK 3.6 · ARM64 · Firma con certificato di debug. <a href="#versione">Dettagli e impronta SHA-256</a></p>
       </div>
       <details class="fix" id="versione">
         <summary>Note della versione e impronte SHA-256</summary>
         <p>La versione italiana <strong>ita-2</strong> per Windows e Android include la correzione per i vecchi salvataggi. Se la lingua salvata non è disponibile, il gioco si avvia in italiano.</p>
-        <p>Su Windows, la patch separata serve solo a chi ha installato la versione ita-1. Su Android, l’APK 3.4 include già tutti i dati di gioco.</p>
+        <p>Su Windows, la patch separata serve solo a chi ha installato la versione ita-1. Su Android, l’APK 3.6 include tutti i dati di gioco e aggiorna le impostazioni grafiche.</p>
+        <p>Se usi la 3.4, conserva l’app installata finché non hai verificato di poter ripristinare i salvataggi. <a href="https://github.com/Fari-VII/pokemon-anil-ita/releases/download/ita-2/Pokemon-Anil-ITA-3.4.apk">Scarica l’APK precedente (3.4)</a>.</p>
         <dl>
           <dt>Windows · Pokemon-Anil-ITA.zip</dt>
           <dd><code>0c1551a64fc492523aff047aa8e957db21fc521c1c004f6d1a26fc8b417c9ae3</code></dd>
-          <dt>Android · Pokemon-Anil-ITA.apk</dt>
+          <dt>Android 3.6 · Pokemon-Anil-ITA.apk</dt>
+          <dd><code>fd85e3db4d16dc6b3baf679b6ff3c52f3d252b59d64f239a8b3c15fe1020c009</code></dd>
+          <dt>Android 3.4 · Pokemon-Anil-ITA-3.4.apk</dt>
           <dd><code>4a5118a080378b315dac6c4ce133012227aa89dc4a14b148eb68d9556e5994b6</code></dd>
           <dt>Patch Windows · Fix-Avvio-Anil-ITA.zip</dt>
           <dd><code>09cb7003b3a3e9676efa052a4785280283ba4fa781b9ce424ca331a62a6970da</code></dd>

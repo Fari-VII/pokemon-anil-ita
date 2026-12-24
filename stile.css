@@ -86,7 +86,10 @@ h1 span{color:white}
 .cta small{display:block;margin-top:3px;font-size:14px;font-weight:750}
 .cta:hover{background:#123bb6}
 .android{background:#52e79e;color:#092e3d}
+.android small{font-size:13px;white-space:nowrap}
 .android:hover{background:#38d98b}
+#avviso-apk{margin-top:22px;max-width:min(100%,450px);font-size:15px;line-height:1.4;font-weight:750;text-wrap:pretty}
+#avviso-apk strong{font-weight:950}
 .cta:active{transform:translateY(3px);box-shadow:0 1px var(--ink)}
 .notes{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:22px;font-size:15px;line-height:1.35;font-weight:800}
 .notes a:hover{color:#052890}
@@ -165,6 +168,8 @@ footer{background:var(--ink);color:#e8f1ff}
   .downloads{width:min(100%,390px);gap:12px}
   .cta{font-size:19px;padding:12px 14px;gap:7px}
   .cta small{font-size:13px}
+  .android small{font-size:12px}
+  #avviso-apk{max-width:min(100%,390px);font-size:14px}
   li p{max-width:none;font-size:15px}
   li{padding-bottom:71px}
   .sprite{width:58px;right:16px;bottom:10px}
@@ -186,6 +191,7 @@ footer{background:var(--ink);color:#e8f1ff}
   .downloads{margin-top:22px;width:min(94%,402px)}
   .cta{font-size:18px;padding:12px;gap:6px}
   .cta small{font-size:12px}
+  #avviso-apk{width:93%;text-wrap:balance}
   .notes{justify-content:center;font-size:14px;margin-top:20px}
   .scene{
     inset:auto 0 0 auto;transform:none;width:max(100%,735px);height:auto;aspect-ratio:2.5;
@@ -214,6 +220,7 @@ footer{background:var(--ink);color:#e8f1ff}
   .downloads{gap:10px;width:96%}
   .cta{padding:11px 9px;gap:5px}
   .cta svg:last-child{width:17px}
+  .android small{font-size:11px}
   .os-icon{width:22px;height:22px}
 }
 @media(max-width:370px){
