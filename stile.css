@@ -90,8 +90,8 @@ h1 span{color:white}
 .android{background:#52e79e;color:#092e3d}
 .android:hover{background:#38d98b}
 .cta:active,.github:active{transform:translateY(3px);box-shadow:0 1px var(--ink)}
-.notes{margin-top:22px;font-size:15px;line-height:1.25;font-weight:800}
-.notes:hover{color:#052890}
+.notes{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:22px;font-size:15px;line-height:1.35;font-weight:800}
+.notes a:hover{color:#052890}
 .steps{padding-block:46px 68px;display:grid;grid-template-columns:1fr auto;align-items:center}
 .steps input{position:absolute;width:1px;height:1px;opacity:0}
 .switch{display:flex;align-items:center;border:2px solid var(--ink);background:white;border-radius:11px;padding:4px;box-shadow:0 2px var(--ink)}
@@ -186,7 +186,7 @@ footer{background:var(--ink);color:#e8f1ff}
   .downloads{margin-top:22px;width:min(94%,402px)}
   .cta{font-size:18px;padding:12px;gap:6px}
   .cta small{font-size:12px}
-  .notes{font-size:14px;margin-top:20px}
+  .notes{justify-content:center;font-size:14px;margin-top:20px}
   .scene{
     inset:auto 0 0 auto;transform:none;width:max(100%,735px);height:auto;aspect-ratio:2.5;
     background-size:100% 100%;

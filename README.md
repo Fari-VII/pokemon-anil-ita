@@ -6,6 +6,8 @@
 
 La traduzione italiana è inclusa in entrambi i download. [Guida illustrata](https://fari-vii.github.io/pokemon-anil-ita/) · [Note della versione e impronte SHA-256](https://github.com/Fari-VII/pokemon-anil-ita/releases/tag/ita-2)
 
+**Pokémon Añil in italiano non è open source.** Gli archivi “Source code” generati da GitHub contengono solo i file della pagina web. I componenti di terze parti mantengono le rispettive licenze.
+
 ## Android
 
 L’APK 3.4 richiede Android 5.0 o successivo e un sistema ARM a 64 bit (`arm64-v8a`). Il file è firmato con un certificato di debug.
